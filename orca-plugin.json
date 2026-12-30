@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "scrapfly",
+  "name": "Scrapfly",
+  "version": "1.0.0",
+  "execution": "declarative",
+  "description": "Web scraping for your coding agents. Connects them to Scrapfly so they can read web pages, take screenshots and extract data.",
+  "author": {
+    "name": "Scrapfly",
+    "url": "https://scrapfly.io"
+  },
+  "homepage": "https://scrapfly.io/docs/mcp/getting-started",
+  "repository": "https://github.com/scrapfly/scrapfly-orca-plugin",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Scrapfly for Orca: web scraping for your coding agents, over a pixel art night scene with a spider web"
+  },
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "scrapfly",
+        "url": "https://mcp.scrapfly.io/mcp"
+      }
+    ]
+  }
+}
